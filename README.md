@@ -1,121 +1,99 @@
-# | Soumyadeep Nath | Data Scientist - Data Analyst - Full Stack AI Engineer |
+# Soumyadeep Nath | E-commerce Data Analyst & Data Scientist
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit-0A0A0A?style=for-the-badge&logo=github&logoColor=white)](https://sdn9300.github.io)
 
-> 🚀 **For the complete interactive experience, visit [sdn9300.github.io](https://sdn9300.github.io)** — this repo is the source code behind the site.
-Built with HTML, CSS, and JavaScript — single-file, no frameworks, no build step.
----
-
-## 🎯 About Me
-
-I'm a Data Scientist, Data Analyst and AI Engineer based in Kolkata, India — currently completing 
-an **Executive PG Programme in Data Science & AI at IIT Roorkee**, working hands-on 
-with Python, SQL, Machine Learning, and production-grade Generative AI systems.
-
-
-I work across the full stack of a data/AI role: ETL pipelines, SQL analytics, supervised 
-ML (scikit-learn), RAG systems with FAISS/Chroma, LLM API integration, and Next.js 
-deployment on Vercel. Currently open to **Data Scientist, Data Analyst, and Generative 
-AI Engineer** roles — on-site in Kolkata or remote.
-
-I specialize in turning raw data into actionable business insights using Python, SQL, Machine Learning, and Generative AI.
+> **For the complete interactive experience, visit [sdn9300.github.io](https://sdn9300.github.io)** — this repo is the source code behind the site.
+> Built with HTML, CSS, and JavaScript — single-file, no frameworks, no build step.
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
 
-### Languages
+I'm a Data Analyst and aspiring Data Scientist focused first on e-commerce analytics. I completed an **Executive PG Programme in Data Science & AI at IIT Roorkee in 2026** and hold M.A. and B.A. degrees in English Literature from Presidency University, Kolkata.
 
-Python • SQL • TypeScript • R
+My core tools are **SQL, Python, BigQuery and Power BI**. My strongest work covers retail transaction analytics, GA4 funnel analysis, customer/RFM segmentation, purchase-intent modelling and session-based recommendations. I also build applied GenAI, ETL and automation prototypes, and I document dataset limitations and model evaluation honestly.
 
-### Frameworks & Platforms
-
-Next.js • Tailwind CSS • Streamlit • Vercel • Git • GitHub
-
-### Data Science & Analytics
-
-NumPy • Pandas • SciPy • EDA • Data Cleaning • ETL Pipelines • Feature Engineering • Statistical Analysis • Hypothesis Testing • A/B Testing • Data Storytelling • Geospatial Analysis • Sports Analytics
-
-### Machine Learning & Statistical Modeling
-
-scikit-learn • Regression • Classification • Random Forest • Gradient Boosting • Generalized Linear Mixed Models (GLMM) • Negative Binomial Regression • Model Evaluation • Time Series Forecasting (Prophet) • Association Rule Mining (Apriori)
-
-### Generative AI
-
-LLM APIs (Groq) • Prompt Engineering • Structured JSON Pipelines • RAG • Embeddings • FAISS • Chroma • Guardrail Design
-
-### Visualization
-
-Plotly • Matplotlib • Seaborn • Recharts • Power BI
-
-### APIs & Data Sources
-
-Firecrawl API • Google Sheets API (gspread) • Gmail API • Google OAuth2 • Meteostat API • Open-Elevation API • StatsBomb • FBref
-
-### Full-Stack & Automation
-
-Playwright • BeautifulSoup4 • PapaParse • Redis • SQLite • Prometheus • YAML • Zod
-
+Preferred work location: **Kolkata, India**. Open to entry-level/junior Data Analyst, Business Analyst, Data Scientist and Machine Learning Engineer roles, especially in e-commerce, D2C, retail tech and marketplaces; remote roles are also welcome.
 
 ---
 
-## ✨ Featured Projects
+## Core Skills
 
-### [Gleaner](https://github.com/sdn9300/gleaner-job-scout)
-**Multi-Board Job Scraper & ETL Pipeline**  
-- Architected a modular ETL pipeline using the Adapter Design Pattern to aggregate job listings from multiple platforms including Naukri, Indeed, RemoteOK, and Wellfound.
-- Engineered resilient scraping workflows using custom headers, anti-bot techniques, and Firecrawl structured extraction.
-- Built exact-match and similarity-based deduplication pipelines alongside role relevance and location filtering systems.
-- Automated reporting through CSV exports and cloud-hosted Google Sheets synchronization.
-- Developed a configurable CLI system driven by centralized YAML configuration files for flexible execution and logging control.
+- **Analytics:** SQL, Python, BigQuery, Power BI, Pandas, NumPy, Polars, DuckDB
+- **Methods:** Data cleaning, EDA, data-quality audits, RFM segmentation, funnel analysis, ETL
+- **Machine Learning:** scikit-learn, LightGBM, Logistic Regression, Random Forests, recommendation systems, model evaluation, SHAP
+- **Visualisation & Apps:** Power BI, Plotly, Matplotlib, Seaborn, Streamlit
+- **Applied GenAI & Automation:** Groq/Gemini APIs, prompt engineering, structured JSON, schema validation, BeautifulSoup4, Firecrawl API, Google Sheets API, FastAPI, MLflow, Git/GitHub
 
-### [Overture Outreach](https://frontend-three-azure-97.vercel.app)
-**AI-Powered Cold Email Outreach Platform**  
-- Architected and implemented a modular backend outreach engine using Python that orchestrates a dual-stage execution pipeline — HTML formatting followed by dynamic tone polishing via the Groq LLM API.
-- Configured secure Google OAuth2 flow handling using Google Client APIs to obtain authorization tokens for rate-safe email delivery via the Gmail API.
--  Implemented asynchronous background execution with a Redis queue system and instrumentation via a Prometheus metrics server.
--  Designed a responsive Next.js frontend dashboard using TypeScript and Tailwind CSS, deployed on Vercel, to display run histories, contact filters, and live mail preview.
-  
-### [AlignResume](https://align-resume-beta.vercel.app)
-**AI-Powered Resume Optimization Platform**  
-- Architected and deployed an end-to-end full-stack AI web application that parses resumes and job descriptions, scores
-alignment quality, and generates ATS-optimized bullet rewrites via a structured JSON prompt pipeline over the Groq API —
-with Zod schema validation ensuring deterministic, parseable LLM outputs.
-- Implemented an automated truthfulness guardrail layer that validates rewritten bullets against the original resume, blocking
-export if hallucinated metrics, employers, or skills are detected — prioritizing honesty over inflation.
-- Engineered Playwright-based headless PDF export, rate-limited API proxy (10 runs/hr per IP), and GitHub-Vercel CI/CD
-auto-deploy; deepened expertise in LLM application architecture, prompt engineering, and production-grade full-stack AI
-deployment.
+Excel is not listed as a current strength; it is a priority learning area.
 
-### [Future Fit](https://skilltrendanalysis-rf3zefgsjaa4l9f8pu2prb.streamlit.app)
-**AI-Powered Skill Trend Intelligence Platform**  
-- Built an end-to-end Time Series and NLP analysis platform processing 224,605 skill mentions extracted from 50,000+ global
-AI/Data Science job postings (2020–2026), using a taxonomy-driven regex extraction engine with word-boundary matching across 100+ skills.
-- Engineered a 10-step deterministic cleaning pipeline and developed a Market Basket Analysis (Apriori) engine mapping 230
-frequent skill itemsets and extracting association rules (lift ≥0.90, confidence ≥0.38) to identify strong co-occurrence trends
-like PyTorch → TensorFlow
-- Implemented a tiered yearly forecasting model using Prophet to project demand shares into 2027, integrating a dynamic
-fallback to linear trend extrapolation if the 80% confidence interval width exceeded a 1.5× variance threshold.
-- Deployed a 6-panel Streamlit dashboard featuring Plotly charts, interactive association rules, and a Groq LLM-powered Skill
-Gap Advisor enriched with association rule insights to generate contextual learning paths.
 ---
-📫 Connect With Me
 
-Email: soumyadeep9300@gmail.com
+## Featured Projects
 
-LinkedIn: linkedin.com/in/soumyadeep-nath-941780250
+### Online Retail II — Sales, Product and Customer Analytics (UCI)
+Cleaned and validated 1,067,371 raw transaction rows, retaining 1,033,036 records after two-stage deduplication. Built a modular Python pipeline for transaction classification, data-quality audits, sales and product analysis, geographic performance, customer analysis and RFM segmentation, with 10 automated tests passing and documented dataset limitations.
 
-GitHub: github.com/sdn9300
+**Tools:** Python, Pandas, NumPy, Jupyter Notebook, pytest
 
-Open to full-time Data Scientist, Data Analyst, and Generative AI opportunities.
+*Repository being prepared.*
 
+### GA4 E-commerce Analytics — BigQuery SQL & Power BI Dashboard
+Used BigQuery SQL to analyse GA4 e-commerce event data and build business-focused views of product interactions, customer activity and funnel performance. Presented the results in an interactive Power BI dashboard for stakeholder-facing exploration.
 
-## 📂 Repository Structure
+**Tools:** Google BigQuery, SQL, Power BI, GA4 event data
 
-```bash
+*Repository being prepared.*
+
+### CartIQ — E-commerce Conversion Intelligence & Session-based Personalization
+Built an end-to-end e-commerce ML prototype from 36.1M browsing events, 4.9M sessions and 819K search queries. Implemented session-level feature pipelines, LightGBM purchase-intent prediction and hybrid next-item recommendations, with FastAPI inference, a Streamlit interface, MLflow tracking and PSI-based drift checks. Offline hash-split results: ROC-AUC 0.7045 and MRR@20 0.1653. Implemented prototype, not a verified production deployment.
+
+**Tools:** Python, Polars, DuckDB, LightGBM, SHAP, FastAPI, Streamlit, MLflow
+
+*Repository being prepared.*
+
+### [CareLoop — No-Show Guard](https://github.com/sdn9300/careloop-noshow-guard)
+Analysed 1,020 synthetic outpatient appointment records across 8 clinics in 6 Indian cities. Designed relational tables, used SQL to examine no-show patterns, and compared Logistic Regression, Decision Tree and Random Forest models. The selected Logistic Regression model achieved ROC-AUC 0.8577 on a random held-out test set. Synthetic-data prototype; not a live clinical deployment.
+
+**Tools:** Python, Pandas, SQL, scikit-learn, Plotly
+
+### [Future Fit — AI-powered Skill Trend Intelligence](https://github.com/sdn9300/Future-Fit-AI-Powered-Skill-Trend-Analysis)
+Processed 224,605 skill mentions from 50,000+ AI and Data Science job postings (2020–2026). Built a Streamlit dashboard with Prophet demand forecasts, Apriori association-rule mining (230 frequent itemsets) and an LLM-assisted skill-gap advisor.
+
+**Live dashboard:** https://skilltrendanalysis-rf3zefgsjaa4l9f8pu2prb.streamlit.app
+
+### [Gleaner — Multi-board Job Scraper & ETL Pipeline](https://github.com/sdn9300/gleaner-job-scout)
+Built a modular ETL pipeline to collect, normalize, deduplicate and aggregate job listings from Naukri, Indeed, RemoteOK and Wellfound/WWR, with role/location filters, CSV exports and Google Sheets synchronization.
+
+---
+
+## Additional AI & Automation Projects
+
+- **[AlignResume](https://github.com/sdn9300/Align-Resume)** — Resume–job alignment and ATS-oriented rewrite prototype with truthfulness guardrails. Live: https://align-resume-beta.vercel.app
+- **[Conductor Agent](https://github.com/sdn9300/conductor-agent)** — LangGraph multi-agent job-search orchestration prototype with a human-in-the-loop review gate.
+- **[Synapse-AI](https://github.com/sdn9300/Synapse-AI)** — Local-first personal knowledge and Graph-RAG prototype.
+- **[Overture Outreach](https://github.com/sdn9300/Overture-Outreach)** — AI-assisted cold-email outreach prototype with Gmail API delivery and an analytics dashboard.
+
+---
+
+## Connect With Me
+
+- Email: soumyadeep9300@gmail.com
+- LinkedIn: https://www.linkedin.com/in/soumyadeep-nath-941780250
+- GitHub: https://github.com/sdn9300
+- Portfolio: https://sdn9300.github.io
+
+Open to entry-level/junior Data Analyst, Business Analyst, Data Scientist and Machine Learning Engineer opportunities, with e-commerce analytics as my first priority.
+
+---
+
+## Repository Structure
+
+```text
 sdn9300.github.io/
-├── index.html          # Main portfolio website (single file)
-├── profile.jpg         # Profile picture
-├── resume.pdf          # Latest resume
-└── README.md           # This file
-
+├── index.html    # Main portfolio website (single file)
+├── profile.jpg   # Profile picture
+├── logo.png      # Site logo
+├── resume.pdf    # Resume
+└── README.md     # This file
+```
