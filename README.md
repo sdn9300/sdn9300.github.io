@@ -31,19 +31,19 @@ Excel is not listed as a current strength; it is a priority learning area.
 
 ## Featured Projects
 
-### Online Retail II — Sales, Product and Customer Analytics (UCI)
+### [Online Retail II — Sales, Product and Customer Analytics (UCI)](https://github.com/sdn9300/online-retail-ii-data-cleaning)
 Cleaned and validated 1,067,371 raw transaction rows, retaining 1,033,036 records after two-stage deduplication. Built a modular Python pipeline for transaction classification, data-quality audits, sales and product analysis, geographic performance, customer analysis and RFM segmentation, with 10 automated tests passing and documented dataset limitations.
 
 **Tools:** Python, Pandas, NumPy, Jupyter Notebook, pytest
 
-*Repository being prepared.*
+**GitHub repository:** https://github.com/sdn9300/online-retail-ii-data-cleaning
 
-### GA4 E-commerce Analytics — BigQuery SQL & Power BI Dashboard
+### [GA4 E-commerce Analytics — BigQuery SQL & Power BI Dashboard](https://github.com/sdn9300/ecommerce-ga4-bigquery-analytics)
 Used BigQuery SQL to analyse GA4 e-commerce event data and build business-focused views of product interactions, customer activity and funnel performance. Presented the results in an interactive Power BI dashboard for stakeholder-facing exploration.
 
 **Tools:** Google BigQuery, SQL, Power BI, GA4 event data
 
-*Repository being prepared.*
+**GitHub repository:** https://github.com/sdn9300/ecommerce-ga4-bigquery-analytics
 
 ### CartIQ — E-commerce Conversion Intelligence & Session-based Personalization
 Built an end-to-end e-commerce ML prototype from 36.1M browsing events, 4.9M sessions and 819K search queries. Implemented session-level feature pipelines, LightGBM purchase-intent prediction and hybrid next-item recommendations, with FastAPI inference, a Streamlit interface, MLflow tracking and PSI-based drift checks. Offline hash-split results: ROC-AUC 0.7045 and MRR@20 0.1653. Implemented prototype, not a verified production deployment.
