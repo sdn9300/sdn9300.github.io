@@ -45,12 +45,12 @@ Used BigQuery SQL to analyse GA4 e-commerce event data and build business-focuse
 
 **GitHub repository:** https://github.com/sdn9300/ecommerce-ga4-bigquery-analytics
 
-### CartIQ — E-commerce Conversion Intelligence & Session-based Personalization
+### [CartIQ — E-commerce Conversion Intelligence & Session-based Personalization](https://github.com/sdn9300/cartiq-ecommerce-ml)
 Built an end-to-end e-commerce ML prototype from 36.1M browsing events, 4.9M sessions and 819K search queries. Implemented session-level feature pipelines, LightGBM purchase-intent prediction and hybrid next-item recommendations, with FastAPI inference, a Streamlit interface, MLflow tracking and PSI-based drift checks. Offline hash-split results: ROC-AUC 0.7045 and MRR@20 0.1653. Implemented prototype, not a verified production deployment.
 
 **Tools:** Python, Polars, DuckDB, LightGBM, SHAP, FastAPI, Streamlit, MLflow
 
-*Repository being prepared.*
+**GitHub repository:** https://github.com/sdn9300/cartiq-ecommerce-ml
 
 ### [CareLoop — No-Show Guard](https://github.com/sdn9300/careloop-noshow-guard)
 Analysed 1,020 synthetic outpatient appointment records across 8 clinics in 6 Indian cities. Designed relational tables, used SQL to examine no-show patterns, and compared Logistic Regression, Decision Tree and Random Forest models. The selected Logistic Regression model achieved ROC-AUC 0.8577 on a random held-out test set. Synthetic-data prototype; not a live clinical deployment.
